@@ -1,5 +1,11 @@
 # Radik: give it a task, follow the work
 
+**Green 21.3-r05 for Apple Silicon** · [Download for Mac](https://github.com/AAkhtanin/radiolaria-radik/releases/download/online-pizzeria-21.3/Radik_Online_Pizzeria_21.3-r05_Mac_arm64.tar.gz) · [First launch and verification](https://github.com/AAkhtanin/radiolaria-radik/blob/main/docs/public/online-pizzeria-21-3/README.md)
+
+Extract the entire archive into a new folder. Open **Mac_client → Open Green.command** and keep Terminal open.
+
+[Earlier Green + Station preview · 22 November](https://github.com/AAkhtanin/radiolaria-radik/wiki/green-station-mac-preview)
+
 **Bring a question and the files it depends on. Follow how Radik turns them into work, an answer and a history you can inspect.** Radik is an interactive application built on the Radiolaria reference kernel. **Green** is its browser workspace. **Liquid Transfer Station** gives that workspace a changing stream of synthetic instrument readings and investigations you can open.
 
 A corrected document can change a calculation. A fresh measurement can change a conclusion. An earlier result can help with a new question while leaving part of it unresolved. Radik keeps the sources, work and decisions behind those changes available for inspection.
@@ -36,7 +42,7 @@ You can follow the application at the level you need: a saved answer, its source
 
 | Your question | Read next |
 | --- | --- |
-| How do I open the application? | [Mac preview guide](https://github.com/AAkhtanin/radiolaria-radik/wiki/green-station-mac-preview) |
+| How do I open the application? | [First launch and verification](https://github.com/AAkhtanin/radiolaria-radik/blob/main/docs/public/online-pizzeria-21-3/README.md) |
 | How do I give it my own files? | [Use Radik](https://github.com/AAkhtanin/radiolaria-radik/wiki/use-radik) |
 | Where do model roles, AVF and BSEP enter? | [How it works](https://github.com/AAkhtanin/radiolaria-radik/wiki/how-it-works) |
 | How does work gain a useful child branch? | [Green file exercise](https://github.com/AAkhtanin/radiolaria-radik/wiki/green-file-task) · [Work and branching](https://github.com/AAkhtanin/radiolaria-radik/wiki/work-and-branching) |

@@ -3,7 +3,9 @@
 ## Start
 
 - [Home](https://github.com/AAkhtanin/radiolaria-radik/wiki/Home)
-- [Download and open Green](https://github.com/AAkhtanin/radiolaria-radik/wiki/green-station-mac-preview)
+- [Download Green 21.3-r05](https://github.com/AAkhtanin/radiolaria-radik/releases/download/online-pizzeria-21.3/Radik_Online_Pizzeria_21.3-r05_Mac_arm64.tar.gz)
+- [First launch and verification](https://github.com/AAkhtanin/radiolaria-radik/blob/main/docs/public/online-pizzeria-21-3/README.md)
+- [Earlier Green + Station preview · 22 November](https://github.com/AAkhtanin/radiolaria-radik/wiki/green-station-mac-preview)
 - [Give Radik a task](https://github.com/AAkhtanin/radiolaria-radik/wiki/use-radik)
 - [FAQ](https://github.com/AAkhtanin/radiolaria-radik/wiki/faq)
 

@@ -40,7 +40,7 @@ Both are distinct from the **17 November preview** and its timing measurements. 
 | 17 November interactive preview | [`e8537504264f5ea8fa5d38d5895e6cad533c64cd`](https://github.com/AAkhtanin/radiolaria-radik/tree/e8537504264f5ea8fa5d38d5895e6cad533c64cd) | Inspect the application source and preview |
 | Accepted Stage08 dossier | [`5ab152aff5417f159b93a2bd6edb70b63fc072d9`](https://github.com/AAkhtanin/radiolaria-radik/blob/5ab152aff5417f159b93a2bd6edb70b63fc072d9/review/stage08_full_minimal_stand_passage/v01/actual_acceptance_01/README.md) | Inspect the composite nine-criterion acceptance |
 | Accepted FULL03 optimization | [`5acff8196504ed0b5a6aaa8f4692cd8779696456`](https://github.com/AAkhtanin/radiolaria-radik/blob/5acff8196504ed0b5a6aaa8f4692cd8779696456/review/stage08_full_minimal_stand_passage/v01/perf_carrier_full03_acceptance_01/README.md) | Read the isolated E comparison and its scope |
-| Radiolaria reference | [`800f38c3407b3f4ec93dc943c977ffeecb614881`](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/specs/current_architecture_lock_v01.md) | Read the canonical kernel/runtime contract |
+| Radiolaria reference | [`800f38c3407b3f4ec93dc943c977ffeecb614881`](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/specs/current_architecture_lock_v01.md) | Read the canonical kernel/runtime contract |
 
 The project entrance, installer and historical exhibits have separate version bindings. Use the release asset for the current bundled installation. Use each pinned source tree for its own implementation or retained evidence; a default-branch landing page alone does not supply the complete installation.
 

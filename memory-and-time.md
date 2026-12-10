@@ -40,7 +40,7 @@ Reading an old result today does not make it newly accepted today. Restarting a 
 
 The 17 November informational profile preserves original acceptance times and caps validity by the earliest applicable boundary. Its configured ceilings are three hours for informational validity and two hours for reuse, with earlier source or policy limits taking precedence. They are profile settings, not a promise that every record stays usable for those durations.
 
-[Temporal rules in the 17 November adapter](https://github.com/AAkhtanin/radiolaria-radik/blob/e8537504264f5ea8fa5d38d5895e6cad533c64cd/app/dynamic_temporal.py) · [Reference memory/time law](https://gitlab.com/radiolaria/radiolaria-os/-/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/specs/current_architecture_lock_v01.md)
+[Temporal rules in the 17 November adapter](https://github.com/AAkhtanin/radiolaria-radik/blob/e8537504264f5ea8fa5d38d5895e6cad533c64cd/app/dynamic_temporal.py) · [Reference memory/time law](https://github.com/AAkhtanin/hedgehog-os/blob/800f38c3407b3f4ec93dc943c977ffeecb614881/specs/current_architecture_lock_v01.md)
 
 ## One changed source, one changed part of the work
 

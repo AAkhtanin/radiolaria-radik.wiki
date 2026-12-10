@@ -1,5 +1,7 @@
 # Open Radik Green on your Mac
 
+**Earlier preview · 22 November 2026.** For the current Apple Silicon version, use the [Green 21.3 first-launch guide](https://github.com/AAkhtanin/radiolaria-radik/blob/main/docs/public/online-pizzeria-21-3/README.md).
+
 **Download the preview, open Green and bring a question of your own.** The package includes the Green workspace and Liquid Transfer Station, together with CPython 3.14.5 and its dependency wheels.
 
 **[Download Radik Green + Liquid Transfer Station](https://github.com/AAkhtanin/radiolaria-radik/releases/download/mac-green-station-preview-20261122/Radik_Green_Station_Mac_Preview_20261122.tar.gz)** · [Release](https://github.com/AAkhtanin/radiolaria-radik/releases/tag/mac-green-station-preview-20261122) · [FAQ](https://github.com/AAkhtanin/radiolaria-radik/wiki/faq)
